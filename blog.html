@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Blog — Akmal Zaki</title>
+    <meta name="description" content="Blog posts.">
+
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdn.jsdelivr.net; font-src 'self' https://fonts.gstatic.com https://cdn.jsdelivr.net; img-src 'self' data: https://hits.sh; object-src 'none'; base-uri 'self';">
+
+    <!-- Favicon / Chrome Website Icon -->
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <link rel="manifest" href="site.webmanifest">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <nav class="nav">
+        <div class="container">
+            <a class="brand" href="index.html">
+                <span class="brand-mark">AZ</span>
+                <span class="brand-name">Akmal Zaki<span>.dev</span></span>
+            </a>
+            <button class="nav-toggle" aria-label="Toggle navigation"><span></span><span></span><span></span></button>
+            <div class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="projects.html">Projects</a>
+                <a href="achievements.html">Achievements</a>
+                <a href="skills.html">Skills</a>
+                <a href="blog.html">Blog</a>
+                <a href="resume.html">Resume</a>
+            </div>
+        </div>
+    </nav>
+
+    <main class="page container">
+        <div class="section-head reveal">
+            <span class="kicker">Blog</span>
+            <h2 class="section-title">Thoughts & <span class="grad-text">Opinions</span></h2>
+            <p class="section-sub">My perspectives on technology, programming, and life.</p>
+        </div>
+        <div id="blog-grid" class="grid grid-2">
+            <!-- Cards injected by blog-renderer.js -->
+        </div>
+        <div id="blog-empty" class="blog-empty" style="display:none;">
+            <h3>Coming Soon</h3>
+            <p class="muted">Future updates will come on the blog post. Stay tuned for upcoming articles.</p>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-left">
+                <p>&copy; <span data-year>2026</span> Akmal Fikri.</p>
+            </div>
+            <div class="socials">
+                <a href="https://github.com/akriii" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><img src="images/github(2).png" alt="GitHub"></a>
+                <a href="https://www.linkedin.com/in/akmal-fikri-331a36275/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><img src="images/linkedin.png" alt="LinkedIn"></a>
+                <a href="mailto:muhammad_26005849@utp.edu.my" aria-label="Email"><img src="images/gmail.png" alt="Email"></a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/lucide.min.js"></script>
+    <script src="js/blog-data.js"></script>
+    <script src="js/blog-renderer.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
